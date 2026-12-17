@@ -13213,8 +13213,8 @@
 	// src/i18n/translations.ts
 	var TRANSLATIONS = {
 		fa: {
-			brandName: "درمان ",
-			pageTitle: "درمان  | مرجع کلینیک‌ها و پزشکان مشهد",
+			brandName: "درمان لینک",
+			pageTitle: "درمان لینک | مرجع کلینیک‌ها و پزشکان مشهد",
 			nav: {
 				home: "خانه",
 				mashhad: "کلینیک‌های مشهد",
@@ -13291,7 +13291,7 @@
 				]
 			},
 			mashhad: {
-				breadcrumbRoot: "درمان ",
+				breadcrumbRoot: "درمان لینک",
 				breadcrumbCurrent: "جستجو در مشهد",
 				title: "کلینیک‌های مشهد",
 				subtitle: "کلینیک‌ها را در فهرست و روی نقشه مقایسه کنید",
